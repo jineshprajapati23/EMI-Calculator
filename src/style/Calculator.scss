@@ -1,0 +1,67 @@
+.main-container {
+  padding: 0;
+  margin-top: 40px;
+  box-sizing: border-box;
+  //   background-color: #0a0a0a;
+  display: flex;
+  width: 100%;
+  color: black;
+  justify-content: center;
+
+  .cal-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #ffffff;
+    padding: 12px;
+    width: 40%;
+    border-radius: 10px;
+
+    h2 {
+      display: flex;
+      justify-content: center;
+    }
+
+    .cal-input-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .cal-input-container .cal-input-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cal-input-container input {
+      padding: 8px;
+      border-radius: 6px;
+      background-color: #ffffff;
+      color: black;
+    }
+
+    .cal-input-container input:active {
+      border-color: blue;
+    }
+
+    .cal-btn-container {
+      display: flex;
+      width: 100%;
+    }
+
+    .cal-btn-container button {
+      background-color: #2563eb;
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      color: #ffffff;
+      font-size: 16px;
+    }
+  }
+
+  .cal-container .result-container {
+    display: flex;
+    flex-direction: column;
+  }
+}
